@@ -4,7 +4,7 @@ Welcome to the Finde Of Perfect Numbers wiki!
 
 `28 = 2^5 - sqrt(2^5 / 2)` -  2^5;
 
-`496 = 2^9 - sqrt(2^9 / 2)` -  2^9...
+`496 = 2^9 - sqrt(2^9 / 2)` -  2^9[... more](https://github.com/RustamPython/finder_of_Perfect_numbers/wiki/List)
 
 BUT:
 
